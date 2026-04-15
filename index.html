@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staking USD (sUSD) — Official Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; color: white; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        .card { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 20px; padding: 2rem; margin: 1rem 0; }
+        h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+        .token-symbol { font-size: 1.5rem; opacity: 0.9; }
+        .address { background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 10px; font-family: monospace; word-break: break-all; margin: 1rem 0; }
+        button { background: #ffd700; color: #333; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: bold; margin-top: 1rem; }
+        button:hover { background: #ffed4a; }
+        .footer { text-align: center; margin-top: 2rem; opacity: 0.7; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>💰 Staking USD</h1>
+            <div class="token-symbol">$sUSD — BEP-20 Token</div>
+        </div>
+
+        <div class="card">
+            <h2>📌 Token Information</h2>
+            <p><strong>Name:</strong> Staking USD</p>
+            <p><strong>Symbol:</strong> sUSD</p>
+            <p><strong>Network:</strong> BNB Chain (BEP-20)</p>
+            <p><strong>Total Supply:</strong> 1,000,000 sUSD</p>
+            <p><strong>Decimals:</strong> 18</p>
+            <p><strong>Peg:</strong> 1 sUSD = 1 USD (nominal)</p>
+        </div>
+
+        <div class="card">
+            <h2>🔗 Contract Address</h2>
+            <div class="address" id="contractAddress">
+                0xd8c802B2feF3744aB3B5aB61AFe60a2173067969
+            </div>
+            <button onclick="copyAddress()">📋 Copy Address</button>
+        </div>
+
+        <div class="card">
+            <h2>✨ Features</h2>
+            <ul style="margin-left: 1.5rem;">
+                <li>✅ Fixed supply — no mint function</li>
+                <li>✅ No pause function — transfers always enabled</li>
+                <li>✅ Fully decentralized</li>
+                <li>✅ Can be sent to any wallet</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🛠️ How to Add to Wallet</h2>
+            <p><strong>MetaMask / Coinbase Wallet:</strong></p>
+            <ol style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                <li>Switch to BNB Chain network</li>
+                <li>Click "Import tokens" / "Add custom token"</li>
+                <li>Paste contract address above</li>
+            </ol>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Staking USD | Official BEP-20 Token</p>
+            <p style="font-size: 0.8rem;">For support: admin@stakingusd.com</p>
+        </div>
+    </div>
+
+    <script>
+        function copyAddress() {
+            const addr = document.getElementById('contractAddress').innerText;
+            navigator.clipboard.writeText(addr);
+            alert('Contract address copied!');
+        }
+    </script>
+</body>
+</html>
